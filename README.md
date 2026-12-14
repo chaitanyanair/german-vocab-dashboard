@@ -1,8 +1,6 @@
 # German Vocabulary Dashboard
 
-An interactive dashboard of the most common German words, built to help learners move from A2 to B1 by studying the words that matter most first.
-
-**Status:** In progress (planning phase). First prototype planned for the end of week 4.
+An interactive dashboard of the most common German words, built to help learners (me) move from A2 to B1 by studying the words that matter most first.
 
 ## What it will show
 
@@ -13,7 +11,7 @@ An interactive dashboard of the most common German words, built to help learners
 
 ## Why this project
 
-Frequency lists are a popular way to learn vocabulary, but they are usually long tables with no sense of progress. This project turns open data into something a learner can explore and act on. The first user is the author, who is learning German.
+Frequency lists are a popular way to learn vocabulary, but they are usually long tables with no sense of progress. This project turns open data into something a learner can explore and act on.
 
 ## Data sources
 
